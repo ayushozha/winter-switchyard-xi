@@ -1,0 +1,17 @@
+{
+  "name": "winter-switchyard-xi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare passing routes across providers and build pre-match team features from a single normalized event schema.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/switchyard-xi/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/switchyard-xi/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py switchyard-xi"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
